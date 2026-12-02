@@ -1,0 +1,28 @@
+{
+  "name": "meshright-stamp",
+  "version": "0.1.0",
+  "description": "Stamp license records into GLB files and compute a canonical content hash that ignores the stamp.",
+  "type": "module",
+  "main": "src/stamp.js",
+  "bin": {
+    "meshright-stamp": "src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "keywords": [
+    "gltf",
+    "glb",
+    "3d",
+    "license",
+    "stellar"
+  ],
+  "author": "Ayça Türkmen",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@gltf-transform/core": "^4.5.1"
+  }
+}
